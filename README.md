@@ -20,7 +20,9 @@
 - 7: IPK, peak current sense
 - 8: DRC, driver collector
 
-## Working with the model
+---
+
+## Using the model
 ### Including the model in LTspice (and other simulators)
 - Put the model subcircuit file (tf34063.sub) in the same directory as the schematic file or in the search paths for models/libraries.
 - Include the .sub file using the SPICE include directive: .include "tf34063.sub"
@@ -34,6 +36,8 @@ For other simulators, the process will be generally similar (e.g. in KiCad, use 
 
 ### Testing the model
 - A working LTspice simulation for the inverting version is in the "TF34063 inverting converter test.asc" file.
+
+---
 
 ## Licensing
 (c) 2025 František Štefanec ("Tefa's electronics"). License: BSD 3-clause, or CC BY-SA 3.0/4.0. The model is provided for free with little restriction, but without any warranty.
