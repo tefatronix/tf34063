@@ -20,7 +20,8 @@
 - 7: IPK, peak current sense
 - 8: DRC, driver collector
 
-## Using the model in LTspice (and other simulators)
+## Working with the model
+### Including the model in LTspice (and other simulators)
 - Put the model subcircuit file (tf34063.sub) in the same directory as the schematic file or in the search paths for models/libraries.
 - Include the .sub file using the SPICE include directive: .include "tf34063.sub"
 - Use the DIP8 symbol (Place Component -> search for DIP8) 
